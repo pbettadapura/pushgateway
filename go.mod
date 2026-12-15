@@ -1,6 +1,6 @@
 module github.com/prometheus/pushgateway
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
